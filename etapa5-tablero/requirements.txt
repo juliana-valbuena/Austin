@@ -1,0 +1,7 @@
+dash==4.5.2
+plotly==7.2.0
+pandas>=2.0
+numpy>=1.26
+scikit-learn==1.9.1
+joblib==1.6.0
+tensorflow-cpu==2.22.0
